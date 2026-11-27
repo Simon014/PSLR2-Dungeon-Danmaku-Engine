@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ddhxti3q81ai"]
+
+[ext_resource type="Script" uid="uid://cryb04v8l3wc0" path="res://ui.gd" id="1_fyqef"]
+
+[node name="UI" type="Control" unique_id=1262515179]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fyqef")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=815082974]
+layout_mode = 0
+offset_left = 238.74998
+offset_top = 13.749992
+offset_right = 405.0
+offset_bottom = 76.0
+theme_override_font_sizes/normal_font_size = 32
+text = "Health"
