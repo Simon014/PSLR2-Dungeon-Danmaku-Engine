@@ -22,6 +22,7 @@ Mode = "Iterative"
 MathFunction = "x*36"
 Var1 = 0.0
 var2 = 9.0
+AimingPosition = "Player"
 metadata/_custom_type_script = "uid://dw6tlb0c7mt7y"
 
 [resource]

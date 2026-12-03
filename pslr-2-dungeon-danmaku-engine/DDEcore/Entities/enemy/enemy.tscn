@@ -7,10 +7,13 @@
 [ext_resource type="Resource" uid="uid://c2xlxk2c1vlin" path="res://Attacks/bomb split spiral.tres" id="4_ngxdo"]
 [ext_resource type="Resource" uid="uid://of2bf5lly7br" path="res://Attacks/exploding rough wall down.tres" id="5_jl61a"]
 [ext_resource type="Script" uid="uid://dugbojoidf3hy" path="res://DDEcore/AttackResources/Attacks/AttackSet.gd" id="6_ax46p"]
-[ext_resource type="Texture2D" uid="uid://b2q3uj0gxrsdh" path="res://DEBUG-DEV-ASSETS/player walk down.png" id="8_ngxdo"]
 
 [sub_resource type="Resource" id="Resource_ngxdo"]
 script = ExtResource("2_aeaae")
+DirectionFunction = "x * 2"
+Speed = 200
+TimeInterval = 0.0
+canAttackWhileMoving = true
 metadata/_custom_type_script = "uid://b4ka7j614u4ck"
 
 [sub_resource type="Resource" id="Resource_d8v1c"]
@@ -23,42 +26,6 @@ radius = 11.045361
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_r7hwg"]
 radius = 61.008198
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jl61a"]
-atlas = ExtResource("8_ngxdo")
-region = Rect2(0, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ax46p"]
-atlas = ExtResource("8_ngxdo")
-region = Rect2(64, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_d8v1c"]
-atlas = ExtResource("8_ngxdo")
-region = Rect2(128, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ejrv5"]
-atlas = ExtResource("8_ngxdo")
-region = Rect2(192, 0, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_6kyhn"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jl61a")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ax46p")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_d8v1c")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ejrv5")
-}],
-"loop": true,
-"name": &"default",
-"speed": 5.0
-}]
 
 [node name="Enemy" type="CharacterBody2D" unique_id=76727699]
 scale = Vector2(3, 3)
@@ -96,8 +63,6 @@ autostart = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=808882822]
 scale = Vector2(0.24218762, 0.24218762)
-sprite_frames = SubResource("SpriteFrames_6kyhn")
-frame_progress = 0.032823697
 
 [connection signal="timeout" from="ATKCD" to="." method="_on_atkcd_timeout"]
 [connection signal="timeout" from="Tick" to="." method="_on_tick_timeout"]

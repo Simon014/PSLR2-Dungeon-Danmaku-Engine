@@ -11,6 +11,15 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_fyqef")
 
+[node name="Partnerhp" type="RichTextLabel" parent="." unique_id=154121287]
+layout_mode = 0
+offset_left = -333.0
+offset_top = 14.0
+offset_right = -166.74997
+offset_bottom = 76.25001
+theme_override_font_sizes/normal_font_size = 32
+text = "Health"
+
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=815082974]
 layout_mode = 0
 offset_left = 238.74998

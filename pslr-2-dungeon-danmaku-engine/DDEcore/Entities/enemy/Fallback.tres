@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b064fhu4pt7fd"]
+
+[ext_resource type="Texture2D" uid="uid://b2q3uj0gxrsdh" path="res://DEBUG-DEV-ASSETS/player walk down.png" id="1_2tt5l"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jl61a"]
+atlas = ExtResource("1_2tt5l")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ax46p"]
+atlas = ExtResource("1_2tt5l")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8v1c"]
+atlas = ExtResource("1_2tt5l")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ejrv5"]
+atlas = ExtResource("1_2tt5l")
+region = Rect2(192, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jl61a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ax46p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8v1c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ejrv5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]

@@ -81,6 +81,7 @@ func _on_atkcd_timeout() -> void:
 	else:
 		defence = corePlayerVars.defence
 	for i in $DetectionArea.get_overlapping_bodies():
+		
 		if (i.friendly == false):
 			if (i.name.contains("Bullet")):
 				if position.distance_to(i.position) < 10:
@@ -99,6 +100,7 @@ func _on_atkcd_timeout() -> void:
 						if (i.effect == "lower attack"):
 							corePlayerVars.AtkLowerRemaining = i.effectDuration
 			if (i.name.contains("Bomb")):
+				
 				if position.distance_to(i.position) < i.explosionRadius * 0.95 and i.iexploded() == true:
 					i.queue_free()
 					if (not isdead):

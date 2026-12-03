@@ -6,6 +6,7 @@
 
 [sub_resource type="Resource" id="Resource_dlv3y"]
 script = ExtResource("1_aqjcb")
+explosionRadius = 100
 metadata/_custom_type_script = "uid://fbv70gg53nhe"
 
 [sub_resource type="Resource" id="Resource_bn020"]
@@ -15,6 +16,7 @@ Mode = "Iterative"
 MathFunction = "randi_range(-10,10)"
 Var1 = 20.0
 var2 = 5.0
+AimingPosition = "Player"
 metadata/_custom_type_script = "uid://dw6tlb0c7mt7y"
 
 [resource]

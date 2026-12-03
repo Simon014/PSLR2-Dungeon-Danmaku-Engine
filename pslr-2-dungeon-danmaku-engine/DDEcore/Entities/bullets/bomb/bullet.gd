@@ -45,7 +45,7 @@ func _on_ttl_timeout() -> void:
 	pass # Replace with function body.
 
 func iexploded():
-	return $TTL.is_stopped()
+	return $explode.visible
 func _on_animation_player_current_animation_changed(name: String) -> void:
 	if name == "":
 		queue_free()
