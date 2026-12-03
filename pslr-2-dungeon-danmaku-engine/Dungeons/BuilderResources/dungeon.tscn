@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://lpika3hwx1wv"]
+
+[ext_resource type="Script" uid="uid://b863rotlx8ilb" path="res://dungeon.gd" id="1_cey23"]
+[ext_resource type="Script" uid="uid://dugbojoidf3hy" path="res://DDEcore/AttackResources/Attacks/AttackSet.gd" id="2_mx5ky"]
+[ext_resource type="Script" uid="uid://b4ka7j614u4ck" path="res://DDEcore/EntityResources/EntityStats.gd" id="3_m03mf"]
+[ext_resource type="Script" uid="uid://dcuds4k63a1w0" path="res://DDEcore/DungeonResources/DungeonStat.gd" id="4_sw8ix"]
+[ext_resource type="PackedScene" uid="uid://b1cprtbkcgujh" path="res://Dungeons/BuilderResources/EntitySpawn.tscn" id="5_m03mf"]
+[ext_resource type="PackedScene" uid="uid://b0u121tpvanrc" path="res://Dungeons/BuilderResources/item_spawn.tscn" id="6_sw8ix"]
+
+[sub_resource type="Resource" id="Resource_adglp"]
+script = ExtResource("4_sw8ix")
+PossibleEnemies = Array[ExtResource("3_m03mf")]([null])
+metadata/_custom_type_script = "uid://dcuds4k63a1w0"
+
+[node name="Dungeon" type="Node2D" unique_id=1178288313]
+script = ExtResource("1_cey23")
+DungeonData = SubResource("Resource_adglp")
+
+[node name="Spawnpoint" parent="." unique_id=912768669 instance=ExtResource("5_m03mf")]
+position = Vector2(41, 262)
+SpawnType = "Partner"
+
+[node name="Spawnpoint2" parent="." unique_id=1900898892 instance=ExtResource("5_m03mf")]
+position = Vector2(-40, 262)
+SpawnType = "Player"
+
+[node name="Spawnpoint3" parent="." unique_id=1818112320 instance=ExtResource("5_m03mf")]
+position = Vector2(-122, 37)
+
+[node name="Spawnpoint4" parent="." unique_id=274596115 instance=ExtResource("5_m03mf")]
+position = Vector2(130, 37)
+
+[node name="ItemSpawn" parent="." unique_id=585160078 instance=ExtResource("6_sw8ix")]
+position = Vector2(0, 129)
+scale = Vector2(15.483, 15.483)
