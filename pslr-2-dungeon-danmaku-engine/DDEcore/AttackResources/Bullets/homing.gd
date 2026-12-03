@@ -4,7 +4,7 @@ class_name homing
 @export var pathstart: float = 5
 
 func Create(ExecutorObject: CharacterBody2D,direction: Vector2) -> CharacterBody2D:
-	var bullet = load("res://Entities/bullets/homing/Bullet.tscn").instantiate()
+	var bullet = load("res://DDEcore/Entities/bullets/homing/Bullet.tscn").instantiate()
 	bullet.damage = damage
 	bullet.speed = speed
 	bullet.TTL = TTL

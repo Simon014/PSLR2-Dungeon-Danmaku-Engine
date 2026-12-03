@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://dpkfjdt4va1fo"]
 
 [ext_resource type="Script" uid="uid://qpp2q3t74mg3" path="res://debug.gd" id="1_03604"]
-[ext_resource type="PackedScene" uid="uid://cgtr8wu6fmp36" path="res://Entities/player/Player.tscn" id="1_vw6t8"]
-[ext_resource type="PackedScene" uid="uid://dmcsko740rpui" path="res://Entities/partner/Partner.tscn" id="3_y8vh0"]
-[ext_resource type="PackedScene" uid="uid://plarhlsmydmo" path="res://Entities/enemy/enemy.tscn" id="4_p6tge"]
+[ext_resource type="PackedScene" uid="uid://cgtr8wu6fmp36" path="res://DDEcore/Entities/player/Player.tscn" id="1_vw6t8"]
+[ext_resource type="PackedScene" uid="uid://ddhxti3q81ai" path="res://ui.tscn" id="3_644yn"]
+[ext_resource type="PackedScene" uid="uid://dmcsko740rpui" path="res://DDEcore/Entities/partner/Partner.tscn" id="3_y8vh0"]
+[ext_resource type="PackedScene" uid="uid://plarhlsmydmo" path="res://DDEcore/Entities/enemy/enemy.tscn" id="4_p6tge"]
 [ext_resource type="Script" uid="uid://canqgpmdpsups" path="res://DDEcore/AttackResources/Attacks/Attack.gd" id="6_8b3ly"]
 [ext_resource type="Resource" uid="uid://bhb8l57yay325" path="res://Attacks/normal sin shoot down.tres" id="6_644yn"]
 [ext_resource type="Resource" uid="uid://of2bf5lly7br" path="res://Attacks/exploding rough wall down.tres" id="7_8b3ly"]
@@ -19,6 +20,8 @@ script = ExtResource("1_03604")
 
 [node name="Player" parent="." unique_id=217802643 instance=ExtResource("1_vw6t8")]
 position = Vector2(569, 254)
+
+[node name="UI" parent="Player" unique_id=1262515179 instance=ExtResource("3_644yn")]
 
 [node name="Partner" parent="." unique_id=617075088 instance=ExtResource("3_y8vh0")]
 position = Vector2(622, 496)

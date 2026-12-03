@@ -6,7 +6,7 @@ class_name effect
 @export var EffectDuration: int = 40
 
 func Create(ExecutorObject: CharacterBody2D,direction: Vector2) -> CharacterBody2D:
-	var bullet = load("res://Entities/bullets/effect/Bullet.tscn").instantiate()
+	var bullet = load("res://DDEcore/Entities/bullets/effect/Bullet.tscn").instantiate()
 	bullet.TTL = TTL
 	bullet.friction = friction
 	bullet.acceleration = acceleration

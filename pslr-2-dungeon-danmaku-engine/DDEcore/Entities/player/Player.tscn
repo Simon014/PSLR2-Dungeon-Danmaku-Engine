@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cgtr8wu6fmp36"]
 
-[ext_resource type="Script" uid="uid://dwyxv6qi88xxj" path="res://Entities/player/PlayerController.gd" id="1_41wu2"]
-[ext_resource type="PackedScene" uid="uid://brt5c0qqu1ajj" path="res://Entities/Managers/attack_executor_manager.tscn" id="2_fe6c5"]
+[ext_resource type="Script" uid="uid://dwyxv6qi88xxj" path="res://DDEcore/Entities/player/PlayerController.gd" id="1_41wu2"]
+[ext_resource type="PackedScene" uid="uid://brt5c0qqu1ajj" path="res://DDEcore/Entities/Managers/attack_executor_manager.tscn" id="2_fe6c5"]
 [ext_resource type="Script" uid="uid://canqgpmdpsups" path="res://DDEcore/AttackResources/Attacks/Attack.gd" id="2_yfiod"]
 [ext_resource type="Script" uid="uid://dugbojoidf3hy" path="res://DDEcore/AttackResources/Attacks/AttackSet.gd" id="3_13ous"]
 [ext_resource type="Resource" uid="uid://sulf3i1h7y32" path="res://Attacks/circle burst.tres" id="3_k5ofa"]

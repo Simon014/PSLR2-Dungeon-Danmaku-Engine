@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://r6gfk2tnng3l"]
 
-[ext_resource type="Script" uid="uid://btogcw64vb6d5" path="res://Entities/bullets/lazer/lazer.gd" id="1_8kuny"]
+[ext_resource type="Script" uid="uid://btogcw64vb6d5" path="res://DDEcore/Entities/bullets/lazer/lazer.gd" id="1_8kuny"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7d5bh"]
 size = Vector2(40, 1049)

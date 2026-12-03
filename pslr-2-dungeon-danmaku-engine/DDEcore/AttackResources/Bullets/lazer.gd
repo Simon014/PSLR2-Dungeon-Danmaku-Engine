@@ -5,7 +5,7 @@ class_name lazer
 @export var warningTime: int = 1
 
 func Create(ExecutorObject: CharacterBody2D,direction: Vector2) -> CharacterBody2D:
-	var bullet = load("res://Entities/bullets/lazer/lazer.tscn").instantiate()
+	var bullet = load("res://DDEcore/Entities/bullets/lazer/lazer.tscn").instantiate()
 	bullet.damage = damage
 	bullet.width = width
 	bullet.TTL = TTL

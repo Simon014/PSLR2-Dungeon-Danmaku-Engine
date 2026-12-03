@@ -5,3 +5,10 @@ class_name EntityStats
 @export var atkDamage = 10
 @export var Health = 100
 @export var atkSpeed = 100
+
+@export_group("Movement Customisation")
+@export var DirectionFunction: String #leave blank for no movement.
+@export var Speed = 100
+
+@export_group("Visual Customisations")
+@export var Sprite: SpriteFrames

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dmcsko740rpui"]
 
-[ext_resource type="Script" uid="uid://i8ef5tbosjct" path="res://Entities/partner/PartnerController.gd" id="1_v2yy7"]
+[ext_resource type="Script" uid="uid://i8ef5tbosjct" path="res://DDEcore/Entities/partner/PartnerController.gd" id="1_v2yy7"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_lu2sr"]
 radius = 5.0

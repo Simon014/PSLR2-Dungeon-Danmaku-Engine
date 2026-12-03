@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://ch6h3a8bn7ah"]
 
-[ext_resource type="Script" uid="uid://bnxxbfwyltulk" path="res://Entities/bullets/bomb/bullet.gd" id="1_g7i7g"]
-[ext_resource type="Texture2D" uid="uid://ddcu5qbsqt1pd" path="res://Entities/bullets/Images/DebugBullet.png" id="2_hxb1k"]
-[ext_resource type="Texture2D" uid="uid://cfb2d2f7f8fix" path="res://Entities/bullets/Images/DebugBullet2.png" id="2_pfyvt"]
+[ext_resource type="Script" uid="uid://bnxxbfwyltulk" path="res://DDEcore/Entities/bullets/bomb/bullet.gd" id="1_g7i7g"]
+[ext_resource type="Texture2D" uid="uid://ddcu5qbsqt1pd" path="res://BulletImages/DebugBullet.png" id="2_hxb1k"]
+[ext_resource type="Texture2D" uid="uid://cfb2d2f7f8fix" path="res://BulletImages/DebugBullet2.png" id="2_pfyvt"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y3fcc"]
 

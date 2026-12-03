@@ -21,6 +21,7 @@ func ExecuteNewAttack(atklist: Array[Attack]) -> void:
 		#clear the previous list.
 		activeAttack.clear()
 		AttackCounter = 0
+		var Successful = 0
 		for atk in atklist:
 			#check 1 : all fields have been filled out.
 			if atk == null or atk.bullet == null or atk.shape == null:
@@ -37,12 +38,12 @@ func ExecuteNewAttack(atklist: Array[Attack]) -> void:
 				atk.bullet.speed = get_parent().atkspeed
 			for i in range(atk.Repeat):
 				activeAttack.append(atk)
-		print(str(len(activeAttack)) + " out of " + str(len(atklist)) + " attacks succesfully initalized")
+			Successful += 1
+		print(str(Successful) + " out of " + str(len(atklist)) + " attacks succesfully initalized")
 		isactive = true
 
 func _on_timer_timeout() -> void:
 	if len(activeAttack) == 0 and current == null:
-		print("no attack initalised.")
 		isactive = false
 		pass
 	if current == null:
