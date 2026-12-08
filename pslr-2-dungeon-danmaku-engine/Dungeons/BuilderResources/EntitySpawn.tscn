@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b1cprtbkcgujh"]
 
-[ext_resource type="Script" uid="uid://dme2u54ryjv01" path="res://Dungeons/BuilderResources/entity_spawn.gd" id="1_jxus6"]
+[ext_resource type="Script" uid="uid://ceqwyo84p2yve" path="res://Dungeons/BuilderResources/entity_spawn.gd" id="1_jxus6"]
 
 [node name="Spawnpoint" type="Node2D" unique_id=912768669]
 script = ExtResource("1_jxus6")

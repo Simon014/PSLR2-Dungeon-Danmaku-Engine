@@ -17,19 +17,24 @@ script = ExtResource("1_cey23")
 DungeonData = SubResource("Resource_adglp")
 
 [node name="Spawnpoint" parent="." unique_id=912768669 instance=ExtResource("5_m03mf")]
-position = Vector2(41, 262)
-SpawnType = "Partner"
-
-[node name="Spawnpoint2" parent="." unique_id=1900898892 instance=ExtResource("5_m03mf")]
-position = Vector2(-40, 262)
+position = Vector2(65, 265)
 SpawnType = "Player"
 
-[node name="Spawnpoint3" parent="." unique_id=1818112320 instance=ExtResource("5_m03mf")]
-position = Vector2(-122, 37)
+[node name="Spawnpoint2" parent="." unique_id=1177345582 instance=ExtResource("5_m03mf")]
+position = Vector2(-102, 124)
+SpawnType = "Partner"
 
-[node name="Spawnpoint4" parent="." unique_id=274596115 instance=ExtResource("5_m03mf")]
-position = Vector2(130, 37)
+[node name="Spawnpoint3" parent="." unique_id=1524514298 instance=ExtResource("5_m03mf")]
+position = Vector2(122, 114)
+
+[node name="Spawnpoint4" parent="." unique_id=1750278505 instance=ExtResource("5_m03mf")]
+position = Vector2(-43, 223)
 
 [node name="ItemSpawn" parent="." unique_id=585160078 instance=ExtResource("6_sw8ix")]
-position = Vector2(0, 129)
-scale = Vector2(15.483, 15.483)
+position = Vector2(29, 38)
+
+[node name="ItemSpawn2" parent="." unique_id=743485373 instance=ExtResource("6_sw8ix")]
+position = Vector2(245, 154)
+
+[node name="ItemSpawn3" parent="." unique_id=890045656 instance=ExtResource("6_sw8ix")]
+position = Vector2(-79, 34)

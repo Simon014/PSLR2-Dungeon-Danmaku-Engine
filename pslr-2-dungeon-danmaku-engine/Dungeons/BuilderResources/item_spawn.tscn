@@ -1,10 +1,9 @@
 [gd_scene format=3 uid="uid://b0u121tpvanrc"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_7pjl8"]
+[ext_resource type="Texture2D" uid="uid://bnmuwvptiinaq" path="res://Items/SpawnPosition.png" id="1_4xns8"]
 
 [node name="ItemSpawn" type="Node2D" unique_id=585160078]
 
-[node name="Area2D" type="Area2D" parent="." unique_id=949105438]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1787151742]
-shape = SubResource("CircleShape2D_7pjl8")
+[node name="SpawnPosition" type="Sprite2D" parent="." unique_id=1042325806]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_4xns8")
